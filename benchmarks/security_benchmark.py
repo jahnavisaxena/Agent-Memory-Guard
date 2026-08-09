@@ -1,6 +1,6 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
-OWASP Agent Memory Guard — Security Benchmark Suite
+Agent Memory Guard — Security Benchmark Suite
 ====================================================
 Evaluates detection accuracy against a corpus of 50+ representative attack payloads
 and generates professional visualizations for documentation and presentations.
@@ -336,7 +336,7 @@ def generate_visualizations(result: BenchmarkResult, output_dir: Path) -> None:
 
     # ---- 1. Detection Scorecard ----
     fig, axes = plt.subplots(1, 4, figsize=(14, 3.5))
-    fig.suptitle("OWASP Agent Memory Guard — Detection Scorecard", fontsize=14, fontweight="bold", y=0.98)
+    fig.suptitle("Agent Memory Guard — Detection Scorecard", fontsize=14, fontweight="bold", y=0.98)
 
     metrics = [
         ("Accuracy", result.accuracy, COLORS["primary"]),
@@ -449,7 +449,7 @@ def generate_visualizations(result: BenchmarkResult, output_dir: Path) -> None:
 
     # ---- 5. Summary Dashboard (combined) ----
     fig = plt.figure(figsize=(16, 10))
-    fig.suptitle("OWASP Agent Memory Guard — Security Benchmark Results\nv0.2.2 | 55 Test Cases | 5 Detectors",
+    fig.suptitle("Agent Memory Guard — Security Benchmark Results\nv0.2.2 | 55 Test Cases | 5 Detectors",
                  fontsize=15, fontweight="bold", y=0.98)
 
     # Top row: Scorecard metrics
@@ -510,7 +510,7 @@ def generate_report(result: BenchmarkResult, output_dir: Path) -> None:
     import numpy as np
     latencies = np.array(result.latencies_us)
 
-    report = f"""# OWASP Agent Memory Guard — Security Benchmark Report
+    report = f"""# Agent Memory Guard — Security Benchmark Report
 
 **Version**: 0.2.2  
 **Test Cases**: {result.total}  
@@ -621,7 +621,7 @@ Results are saved to `benchmarks/results/`.
 
 if __name__ == "__main__":
     print("=" * 70)
-    print("  OWASP Agent Memory Guard — Security Benchmark Suite")
+    print("  Agent Memory Guard — Security Benchmark Suite")
     print("=" * 70)
     print(f"\n  Running {len(ATTACK_CORPUS)} test cases...\n")
 

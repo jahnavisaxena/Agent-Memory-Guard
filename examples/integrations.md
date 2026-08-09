@@ -1,6 +1,6 @@
-# Framework integration recipes
+﻿# Framework integration recipes
 
-Copy-paste starting points for using **OWASP Agent Memory Guard** with the most
+Copy-paste starting points for using **Agent Memory Guard** with the most
 common agent frameworks. All recipes use only the public API shipped today
 (`MemoryGuard`, `Policy`, `MemoryStore`, `PolicyViolation`); no upcoming-version
 features are required.

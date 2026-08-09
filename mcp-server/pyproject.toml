@@ -1,14 +1,14 @@
 ﻿[project]
 name = "amg-mcp-server"
 version = "0.1.0"
-description = "OWASP Agent Memory Guard as an MCP server - runtime defense for AI agent memory stores"
+description = "Agent Memory Guard as an MCP server - runtime defense for AI agent memory stores"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
 authors = [
     { name = "Vaishnavi Gudur", email = "vgudur.dev@gmail.com" },
 ]
-keywords = ["mcp", "security", "ai-agents", "memory-poisoning", "owasp", "prompt-injection"]
+keywords = ["mcp", "security", "ai-agents", "memory-poisoning", "prompt-injection"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",

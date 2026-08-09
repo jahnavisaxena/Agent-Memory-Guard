@@ -1,4 +1,4 @@
-name: Track Referrers & Analytics
+﻿name: Track Referrers & Analytics
 
 on:
   schedule:
@@ -22,11 +22,11 @@ jobs:
           mkdir -p analytics
 
           # Get referrer data (top 10 referrers in last 14 days)
-          gh api repos/OWASP/www-project-agent-memory-guard/traffic/popular/referrers \
+          gh api repos/jahnavisaxena/Agent-Memory-Guard/traffic/popular/referrers \
             > analytics/referrers-$(date +%Y-%m-%d).json
 
           # Get referring paths
-          gh api repos/OWASP/www-project-agent-memory-guard/traffic/popular/paths \
+          gh api repos/jahnavisaxena/Agent-Memory-Guard/traffic/popular/paths \
             > analytics/paths-$(date +%Y-%m-%d).json
 
           # Get views

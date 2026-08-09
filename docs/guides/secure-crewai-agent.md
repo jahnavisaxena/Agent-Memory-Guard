@@ -151,4 +151,4 @@ Both write-path and read-path are protected. Even if a memory was somehow writte
 
 ---
 
-*This guide is part of the [OWASP Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard) project — the reference implementation for OWASP Agentic AI Top 10 ASI06 (Memory & Context Poisoning).*
+*This guide is part of the [Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard) project — the reference implementation for OWASP Agentic AI Top 10 ASI06 (Memory & Context Poisoning).*

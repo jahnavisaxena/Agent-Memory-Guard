@@ -1,4 +1,4 @@
-"""Tests for the LangChain Agent Memory Guard middleware."""
+﻿"""Tests for the LangChain Agent Memory Guard middleware."""
 
 from __future__ import annotations
 
@@ -209,7 +209,7 @@ class TestWrapToolCall:
         handler = MagicMock(return_value=malicious_result)
 
         result = mw.wrap_tool_call(request, handler)
-        assert "Content removed by OWASP Agent Memory Guard" in result.content
+        assert "Content removed by Agent Memory Guard" in result.content
         assert result.tool_call_id == "call_789"
 
     def test_violation_count_increments(self):

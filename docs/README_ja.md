@@ -1,11 +1,11 @@
-﻿# OWASP Agent Memory Guard
+﻿# Agent Memory Guard
 
 **AIエージェントのメモリを毒入れ攻撃から守るランタイム防御ライブラリ**
 
 [![PyPI version](https://img.shields.io/pypi/v/agent-memory-guard.svg)](https://pypi.org/project/agent-memory-guard/)
 [![Python versions](https://img.shields.io/pypi/pyversions/agent-memory-guard.svg)](https://pypi.org/project/agent-memory-guard/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/jahnavisaxena/Agent-Memory-Guard/blob/main/LICENSE.md)
-[![OWASP Incubator](https://img.shields.io/badge/OWASP-Incubator-yellow.svg)](https://github.com/jahnavisaxena/Agent-Memory-Guard)
+[![Agent Memory Guard](https://img.shields.io/badge/Agent%20Memory%20Guard-Security-blue)](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 
 > 🇯🇵 これは日本語版READMEです。[English version はこちら](../README.md)
 

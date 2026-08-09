@@ -67,5 +67,5 @@ rules:
 
 ## References
 
-- [OWASP Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard)
+- [Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 - [OWASP ASI06: Memory Poisoning](https://owasp.org/www-project-top-10-for-llm-applications/)

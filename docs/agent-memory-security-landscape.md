@@ -16,14 +16,14 @@ The Agent Security Bench reports a highest average attack success rate of 84.30%
 
 ## The Tools
 
-### OWASP Agent Memory Guard
+### Agent Memory Guard
 
 | Attribute | Detail |
 |-----------|--------|
 | **Focus** | Write-time and read-time memory screening |
 | **Architecture** | Drop-in middleware between agent and memory store |
 | **License** | Apache 2.0 (fully open source) |
-| **Backing** | OWASP Incubator Project |
+| **Backing** | Open Source (Apache-2.0) |
 | **Install** | `pip install agent-memory-guard` |
 | **Stars** | 44 (growing) |
 | **Downloads** | 5,800+ |
@@ -136,7 +136,7 @@ The Agent Security Bench reports a highest average attack success rate of 84.30%
 
 ## Decision Framework
 
-**Choose OWASP Agent Memory Guard if:**
+**Choose Agent Memory Guard if:**
 - You want a standards-aligned open-source baseline
 - You use any memory store (not just Hindsight)
 - You need both read and write path screening
@@ -170,4 +170,4 @@ The Agent Security Bench reports a highest average attack success rate of 84.30%
 
 ---
 
-*This page is maintained by the OWASP Agent Memory Guard project. If you maintain a tool that should be listed here, open a PR or issue.*
+*This page is maintained by the Agent Memory Guard project. If you maintain a tool that should be listed here, open a PR or issue.*

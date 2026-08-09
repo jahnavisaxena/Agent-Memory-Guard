@@ -15,7 +15,7 @@
             - - Structured `SecurityEvent` emission for forensics and monitoring
               - - Comprehensive test suite (29 tests, 85%+ coverage)
                 - - CI/CD pipeline with GitHub Actions (lint, type-check, test, publish)
-                  - - OWASP branding and alignment with ASI06 reference implementation
+                  - - ASI06 reference implementation alignment
                    
                     - ### Security
                     - - Detects and blocks prompt injection patterns in memory writes
@@ -26,9 +26,9 @@
                             - ## [0.1.0] - 2026-03-15
                            
                             - ### Added
-                            - - Initial project structure and OWASP proposal
+                            - - Initial project structure and proposal
                               - - Basic memory guard concept and architecture design
-                                - - Project accepted into OWASP Incubator
+                                - - Project structure established
                                  
                                   - [0.2.1]: https://github.com/jahnavisaxena/Agent-Memory-Guard/releases/tag/v0.2.1
                                   - [0.1.0]: https://github.com/jahnavisaxena/Agent-Memory-Guard/releases/tag/v0.1.0

@@ -1,6 +1,6 @@
-name: 'Agent Memory Guard Scanner'
+﻿name: 'Agent Memory Guard Scanner'
 description: 'Scan AI agent projects for memory poisoning vulnerabilities'
-author: 'OWASP Agent Memory Guard'
+author: 'Agent Memory Guard'
 
 branding:
   icon: 'shield'

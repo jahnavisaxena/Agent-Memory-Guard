@@ -1,6 +1,6 @@
 ﻿#!/usr/bin/env python3
 """
-OWASP Agent Memory Guard — Interactive Attack Demo
+Agent Memory Guard — Interactive Attack Demo
 ====================================================
 A visually compelling terminal demo that shows memory poisoning attacks
 being detected and blocked in real-time. Perfect for:
@@ -66,7 +66,7 @@ def print_header() -> None:
     print(f"""
 {C.CYAN}{C.BOLD}╔══════════════════════════════════════════════════════════════════╗
 ║                                                                  ║
-║   🛡️  OWASP Agent Memory Guard — Live Attack Demo               ║
+║   🛡️  Agent Memory Guard — Live Attack Demo               ║
 ║                                                                  ║
 ║   Runtime defense against AI agent memory poisoning (ASI06)      ║
 ║                                                                  ║

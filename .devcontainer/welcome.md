@@ -1,6 +1,6 @@
 ﻿# 🛡️ Secure AI Agent Starter
 
-Welcome! This environment has **OWASP Agent Memory Guard** pre-installed alongside popular agent frameworks.
+Welcome! This environment has **Agent Memory Guard** pre-installed alongside popular agent frameworks.
 
 ## Quick Demo
 
@@ -31,4 +31,4 @@ python demo.py
 
 - [Full documentation](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 - [Integration guides](https://github.com/jahnavisaxena/Agent-Memory-Guard/tree/main/docs/guides)
-- [OWASP Agentic AI Top 10](https://owasp.org/www-project-agentic-ai-top-10/)
+- [OWASP Top 10 for Agentic AI](https://owasp.org/www-project-top-10-for-llm-applications/)

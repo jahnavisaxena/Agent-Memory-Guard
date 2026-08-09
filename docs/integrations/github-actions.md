@@ -1,4 +1,4 @@
-# GitHub Actions Integration
+﻿# GitHub Actions Integration
 
 Scan your codebase for memory security vulnerabilities in CI/CD with the official AMG GitHub Action. Results appear in GitHub's Security tab via SARIF integration.
 
@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: OWASP/www-project-agent-memory-guard/action@main
+      - uses: jahnavisaxena/Agent-Memory-Guard/action@main
         with:
           scan-path: "."
           min-severity: "medium"
@@ -53,7 +53,7 @@ jobs:
 ### Block PRs with Critical Findings
 
 ```yaml
-- uses: OWASP/www-project-agent-memory-guard/action@main
+- uses: jahnavisaxena/Agent-Memory-Guard/action@main
   id: amg
   with:
     min-severity: "critical"
@@ -75,7 +75,7 @@ jobs:
 ### Scan Multiple Languages
 
 ```yaml
-- uses: OWASP/www-project-agent-memory-guard/action@main
+- uses: jahnavisaxena/Agent-Memory-Guard/action@main
   with:
     include-patterns: "**/*.py,**/*.js,**/*.ts"
     exclude-patterns: "**/node_modules/**,**/test*/**"
@@ -84,7 +84,7 @@ jobs:
 ### JSON Report as Artifact
 
 ```yaml
-- uses: OWASP/www-project-agent-memory-guard/action@main
+- uses: jahnavisaxena/Agent-Memory-Guard/action@main
   with:
     output-format: "json"
     upload-sarif: "false"

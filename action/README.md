@@ -1,4 +1,4 @@
-﻿# OWASP Agent Memory Guard — GitHub Action
+﻿# Agent Memory Guard — GitHub Action
 
 Scan your AI agent code for memory poisoning vulnerabilities (OWASP ASI06) in every PR and push.
 
@@ -18,8 +18,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Run OWASP Agent Memory Guard
-        uses: OWASP/www-project-agent-memory-guard/action@main
+      - name: Run Agent Memory Guard
+        uses: jahnavisaxena/Agent-Memory-Guard/action@main
         with:
           scan-path: '.'
           fail-on-findings: 'true'
@@ -65,7 +65,7 @@ When using `output-format: sarif`, findings appear directly in the **Security** 
 ### Scan only specific directories
 
 ```yaml
-- uses: OWASP/www-project-agent-memory-guard/action@main
+- uses: jahnavisaxena/Agent-Memory-Guard/action@main
   with:
     scan-path: 'src/agents'
     include-patterns: '**/*.py'
@@ -74,7 +74,7 @@ When using `output-format: sarif`, findings appear directly in the **Security** 
 ### Non-blocking scan (report only)
 
 ```yaml
-- uses: OWASP/www-project-agent-memory-guard/action@main
+- uses: jahnavisaxena/Agent-Memory-Guard/action@main
   with:
     fail-on-findings: 'false'
     output-format: 'json'
@@ -83,7 +83,7 @@ When using `output-format: sarif`, findings appear directly in the **Security** 
 ### Critical-only blocking
 
 ```yaml
-- uses: OWASP/www-project-agent-memory-guard/action@main
+- uses: jahnavisaxena/Agent-Memory-Guard/action@main
   with:
     min-severity: 'critical'
     fail-on-findings: 'true'
@@ -91,6 +91,6 @@ When using `output-format: sarif`, findings appear directly in the **Security** 
 
 ## Related
 
-- [OWASP Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard) — Full runtime protection library
-- [OWASP Top 10 for Agentic Applications](https://owasp.org/www-project-top-10-for-llm-applications/) — ASI06: Memory Poisoning
+- [Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard) — Full runtime protection library
+- [OWASP Top 10 for Agentic AI](https://owasp.org/www-project-top-10-for-llm-applications/) — ASI06: Memory Poisoning
 - Install the library: `pip install agent-memory-guard`

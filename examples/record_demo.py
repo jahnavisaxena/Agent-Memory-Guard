@@ -37,7 +37,7 @@ def print_header() -> None:
     print(f"""
 {C.CYAN}{C.BOLD}╔══════════════════════════════════════════════════════════════════╗
 ║                                                                  ║
-║   🛡️  OWASP Agent Memory Guard — Live Attack Demo               ║
+║   🛡️  Agent Memory Guard — Live Attack Demo               ║
 ║                                                                  ║
 ║   Runtime defense against AI agent memory poisoning (ASI06)      ║
 ║   pip install agent-memory-guard                                 ║

@@ -1,4 +1,4 @@
-# CLI Reference
+﻿# CLI Reference
 
 Agent Memory Guard provides a command-line interface for scanning codebases, checking individual text values, and running the API server.
 
@@ -24,7 +24,7 @@ pip install agent-memory-guard
 ```
 usage: amg [-h] [--version] {scan,serve,check} ...
 
-OWASP Agent Memory Guard — protect AI agent memory from poisoning attacks.
+Agent Memory Guard — protect AI agent memory from poisoning attacks.
 
 options:
   -h, --help           show this help message and exit

@@ -1,4 +1,4 @@
-"""OWASP Agent Memory Guard — REST API Server.
+﻿"""Agent Memory Guard — REST API Server.
 
 Provides a FastAPI-based REST API for runtime memory scanning.
 Start with: `amg serve` or `uvicorn agent_memory_guard.server:app`
@@ -41,7 +41,7 @@ from agent_memory_guard.events import SourceClass
 # ============================================================================
 
 app = FastAPI(
-    title="OWASP Agent Memory Guard API",
+    title="Agent Memory Guard API",
     description=(
         "Runtime defense layer that protects AI agent memory from poisoning attacks. "
         "Screens memory reads/writes for prompt injection, data leakage, "

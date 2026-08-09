@@ -48,5 +48,5 @@ These Semgrep rules catch the vulnerability at development time. Agent Memory Gu
 
 ## References
 
-- [OWASP Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard)
+- [Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 - [OWASP Top 10 for Agentic Applications — ASI06](https://owasp.org/www-project-top-10-for-llm-applications/)

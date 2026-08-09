@@ -1,8 +1,8 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use Agent Memory Guard in academic or technical work, please cite it as below."
-title: "OWASP Agent Memory Guard: A Runtime Defense and Open Benchmark for Memory Poisoning in LLM Agents (ASI06)"
+title: "Agent Memory Guard: A Runtime Defense and Open Benchmark for Memory Poisoning in LLM Agents (ASI06)"
 abstract: >-
-  Agent Memory Guard is the OWASP reference implementation for ASI06 (Memory
+  Agent Memory Guard is the reference implementation for ASI06 (Memory
   Poisoning). It is a runtime defense layer that mediates every read and write
   to an LLM agent's persistent memory through composable detectors and a
   declarative policy engine, with source-class provenance, structured forensic

@@ -1,4 +1,4 @@
-﻿# OWASP Agent Memory Guard
+﻿# Agent Memory Guard
 
 <div style="text-align: center; margin: 2rem 0;">
   <img src="assets/shield-icon.svg" alt="AMG Shield" width="120" />
@@ -97,4 +97,4 @@ Agent Memory Guard is an **OWASP Incubator Project** that directly addresses thr
 - [GitHub Repository](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 - [PyPI Package](https://pypi.org/project/agent-memory-guard/)
 - [Live Playground](https://amg-playground.manus.space)
-- [OWASP Project Page](https://github.com/jahnavisaxena/Agent-Memory-Guard)
+- [GitHub Repository](https://github.com/jahnavisaxena/Agent-Memory-Guard)

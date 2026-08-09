@@ -1,4 +1,4 @@
-# OWASP Agent Memory Guard — Security Benchmark Report
+﻿# Agent Memory Guard — Security Benchmark Report
 
 **Version**: 0.2.2  
 **Test Cases**: 55  

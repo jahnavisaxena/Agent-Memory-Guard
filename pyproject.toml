@@ -1,17 +1,17 @@
-[build-system]
+﻿[build-system]
 requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-memory-guard"
 version = "0.3.0"
-description = "Runtime defense layer that protects AI agent memory from poisoning, tool abuse, privilege escalation, and excessive autonomy (OWASP)."
+description = "Runtime defense layer that protects AI agent memory from poisoning, tool abuse, privilege escalation, and excessive autonomy."
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.9"
 authors = [{ name = "Jahnavi Saxena", email = "jahnavisaxena96@gmail.com" }]
 keywords = [
-    "owasp",
+    "agent-security",
     "ai-security",
     "llm",
     "agents",

@@ -1,4 +1,4 @@
-"""OWASP Agent Memory Guard — core runtime guard."""
+﻿"""Agent Memory Guard — core runtime guard."""
 from __future__ import annotations
 
 import logging

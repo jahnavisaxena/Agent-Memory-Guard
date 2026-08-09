@@ -1,5 +1,5 @@
-{
-  "name": "Secure AI Agent Starter (OWASP Agent Memory Guard)",
+﻿{
+  "name": "Secure AI Agent Starter (Agent Memory Guard)",
   "image": "mcr.microsoft.com/devcontainers/python:3.11",
   "features": {
     "ghcr.io/devcontainers/features/github-cli:1": {}

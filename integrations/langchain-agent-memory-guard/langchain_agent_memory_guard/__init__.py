@@ -1,4 +1,4 @@
-"""LangChain middleware integration for OWASP Agent Memory Guard.
+﻿"""LangChain middleware integration for Agent Memory Guard.
 
 Provides runtime defense against AI agent memory poisoning (OWASP ASI06)
 by scanning model inputs and outputs for prompt injection, secret leakage,

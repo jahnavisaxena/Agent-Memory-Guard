@@ -1,6 +1,6 @@
-# Roadmap
+﻿# Roadmap
 
-This document outlines the planned development for OWASP Agent Memory Guard.
+This document outlines the planned development for Agent Memory Guard.
 Community contributions are welcome for any item below.
 
 ## v0.3.0 — Q2 2026
@@ -29,7 +29,7 @@ Community contributions are welcome for any item below.
 | Feature | Description | Status |
 |---------|-------------|--------|
 | Multi-agent security | Cross-agent memory isolation and trust boundaries | Planned |
-| OWASP Lab promotion | Apply for Lab project status | Planned |
+| v1.0.0 stable release | Production-ready, multi-agent support | Planned |
 | Formal verification | Prove policy correctness properties | Research |
 | Enterprise features | RBAC, audit trails, compliance reporting | Planned |
 

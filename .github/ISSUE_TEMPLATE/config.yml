@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/jahnavisaxena/Agent-Memory-Guard/security/policy
     about: Please report security issues privately via our security policy, not as a public issue.
   - name: Question or discussion
-    url: https://owasp.slack.com
-    about: Ask questions in the OWASP Slack workspace (#project-agent-memory-guard).
+    url: https://github.com/jahnavisaxena/Agent-Memory-Guard/discussions
+    about: Ask questions in GitHub Discussions.

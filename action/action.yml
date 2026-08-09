@@ -1,6 +1,6 @@
-name: 'OWASP Agent Memory Guard Scan'
+﻿name: 'Agent Memory Guard Scan'
 description: 'Scan AI agent code for memory poisoning vulnerabilities (OWASP ASI06). Detects prompt injection, secret leakage, tool abuse, privilege escalation, excessive autonomy, and cross-task contamination.'
-author: 'OWASP Agent Memory Guard Project'
+author: 'Agent Memory Guard Project'
 
 branding:
   icon: 'shield'

@@ -1,4 +1,4 @@
-"""AutoGen integration for OWASP Agent Memory Guard.
+﻿"""AutoGen integration for Agent Memory Guard.
 
 Provides drop-in memory security for AutoGen multi-agent conversations:
 - GuardedGroupChat: Scans every message before it enters group chat history

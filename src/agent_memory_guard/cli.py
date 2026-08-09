@@ -1,4 +1,4 @@
-"""OWASP Agent Memory Guard — CLI interface.
+﻿"""Agent Memory Guard — CLI interface.
 
 Provides two main commands:
   amg scan <path>   — Static security scanner for AI agent codebases
@@ -16,7 +16,7 @@ from typing import Any
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="amg",
-        description="OWASP Agent Memory Guard — Protect AI agent memory from poisoning attacks",
+        description="Agent Memory Guard — Protect AI agent memory from poisoning attacks",
     )
     parser.add_argument(
         "--version", action="store_true", help="Show version and exit"

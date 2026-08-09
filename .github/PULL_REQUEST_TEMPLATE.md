@@ -1,4 +1,4 @@
-<!-- Thanks for contributing to OWASP Agent Memory Guard. -->
+﻿<!-- Thanks for contributing to Agent Memory Guard. -->
 
 ## Summary
 

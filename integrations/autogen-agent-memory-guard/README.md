@@ -1,7 +1,7 @@
 ﻿# AutoGen Agent Memory Guard
 
 [![PyPI](https://img.shields.io/pypi/v/autogen-agent-memory-guard)](https://pypi.org/project/autogen-agent-memory-guard/)
-[![OWASP](https://img.shields.io/badge/OWASP-Agent%20Memory%20Guard-blue)](https://github.com/jahnavisaxena/Agent-Memory-Guard)
+[![Agent Memory Guard](https://img.shields.io/badge/Agent%20Memory%20Guard-Security-blue)](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 
 Memory security middleware for [Microsoft AutoGen](https://github.com/microsoft/autogen) agents. Scans all messages for prompt injection, secret leakage, and memory poisoning attacks before they enter agent memory.
 
@@ -106,7 +106,7 @@ print(f"Avg latency: {metrics['avg_latency_us']}µs")
 
 ## Links
 
-- [OWASP Project Page](https://github.com/jahnavisaxena/Agent-Memory-Guard)
+- [GitHub Repository](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 - [Core Library (agent-memory-guard)](https://pypi.org/project/agent-memory-guard/)
 - [LangChain Integration](https://pypi.org/project/langchain-agent-memory-guard/)
 - [GitHub Repository](https://github.com/jahnavisaxena/Agent-Memory-Guard)

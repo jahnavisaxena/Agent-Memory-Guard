@@ -1,4 +1,4 @@
-                                 Apache License
+﻿                                 Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
 
@@ -185,7 +185,7 @@
       "Alarm" or "alarm" page of the relevant project to find
       the preferred comment style.
 
-   Copyright 2026 OWASP Foundation
+   Copyright 2026 Jahnavi Saxena
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.

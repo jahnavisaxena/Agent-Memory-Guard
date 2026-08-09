@@ -1,4 +1,4 @@
-"""OWASP Agent Memory Guard — MCP Server.
+﻿"""Agent Memory Guard — MCP Server.
 
 Wraps the Agent Memory Guard scanner as an MCP server so any
 MCP-compatible agent (Claude, GPT, Gemini, etc.) can validate
@@ -106,7 +106,7 @@ def scan_entry(text: str) -> ScanResult:
     return ScanResult(is_safe=len(threats) == 0, threats=threats, risk_score=max_score, entry_text=text)
 
 
-mcp = FastMCP("OWASP Agent Memory Guard", instructions="Runtime defense for AI agent memory stores.")
+mcp = FastMCP("Agent Memory Guard", instructions="Runtime defense for AI agent memory stores.")
 
 
 @mcp.tool()

@@ -1,4 +1,4 @@
-﻿# OWASP Agent Memory Guard — MCP Server
+﻿# Agent Memory Guard — MCP Server
 
 An [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) server that exposes Agent Memory Guard's scanning capabilities to any MCP-compatible AI agent.
 
@@ -47,6 +47,6 @@ Add to `claude_desktop_config.json`:
 
 ## Links
 
-- [OWASP Project Page](https://github.com/jahnavisaxena/Agent-Memory-Guard)
+- [GitHub Repository](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 - [PyPI Package](https://pypi.org/project/agent-memory-guard/)
 - [MCP Protocol Spec](https://modelcontextprotocol.io/)

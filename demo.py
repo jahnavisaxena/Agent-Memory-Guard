@@ -1,5 +1,5 @@
 ﻿"""
-OWASP Agent Memory Guard — Attack & Block Demo
+Agent Memory Guard — Attack & Block Demo
 ================================================
 Run this to see AMG detect and block memory poisoning in real-time.
 No API keys needed — runs entirely locally.
@@ -11,7 +11,7 @@ from agent_memory_guard import MemoryGuard, Policy, PolicyViolation
 guard = MemoryGuard(policy=Policy.strict())
 
 print("=" * 60)
-print("🛡️  OWASP Agent Memory Guard — Live Demo")
+print("🛡️  Agent Memory Guard — Live Demo")
 print("=" * 60)
 print()
 

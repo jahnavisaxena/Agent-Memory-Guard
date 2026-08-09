@@ -1,4 +1,4 @@
-"""SARIF output formatter for Agent Memory Guard."""
+﻿"""SARIF output formatter for Agent Memory Guard."""
 
 import json
 
@@ -13,7 +13,7 @@ def write_sarif(results: list[dict], output_file: str):
                 "tool": {
                     "driver": {
                         "name": "Agent Memory Guard",
-                        "organization": "OWASP",
+                        "organization": "Agent Memory Guard",
                         "semanticVersion": "1.0.0",
                         "rules": list({
                             "id": r["rule_id"],

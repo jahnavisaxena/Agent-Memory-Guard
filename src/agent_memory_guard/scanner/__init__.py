@@ -1,4 +1,4 @@
-﻿"""OWASP Agent Memory Guard — Static Security Scanner.
+﻿"""Agent Memory Guard — Static Security Scanner.
 
 Scans Python source files for potential memory poisoning vulnerabilities
 in AI agent code. Used by the CLI (`amg scan`) and the GitHub Action.
@@ -381,7 +381,7 @@ def format_text(result: ScanResult) -> str:
     """Format results as human-readable text."""
     lines = []
     lines.append("=" * 70)
-    lines.append("  OWASP Agent Memory Guard — Security Scan Results")
+    lines.append("  Agent Memory Guard — Security Scan Results")
     lines.append("=" * 70)
     lines.append("")
     lines.append(f"  Files scanned:        {result.files_scanned}")
@@ -422,7 +422,7 @@ def format_text(result: ScanResult) -> str:
 def format_json(result: ScanResult) -> str:
     """Format results as JSON."""
     data: dict[str, Any] = {
-        "tool": "owasp-agent-memory-guard",
+        "tool": "agent-memory-guard",
         "version": "0.3.0",
         "summary": {
             "files_scanned": result.files_scanned,
@@ -499,7 +499,7 @@ def format_sarif(result: ScanResult) -> str:
             {
                 "tool": {
                     "driver": {
-                        "name": "OWASP Agent Memory Guard",
+                        "name": "Agent Memory Guard",
                         "version": "0.3.0",
                         "informationUri": "https://github.com/jahnavisaxena/Agent-Memory-Guard",
                         "rules": list(rules.values()),

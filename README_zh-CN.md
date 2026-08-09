@@ -1,4 +1,4 @@
-﻿# OWASP Agent Memory Guard
+﻿# Agent Memory Guard
 
 ## 📦 12,600+ 总下载量
 

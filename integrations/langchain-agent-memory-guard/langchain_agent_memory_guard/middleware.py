@@ -1,4 +1,4 @@
-"""OWASP Agent Memory Guard middleware for LangChain agents.
+﻿"""Agent Memory Guard middleware for LangChain agents.
 
 This middleware intercepts model calls and tool calls to scan for memory
 poisoning attacks including prompt injection, secret leakage, and
@@ -29,7 +29,7 @@ ResponseT = TypeVar("ResponseT", default=Any)
 
 
 class MemoryGuardMiddleware(AgentMiddleware):
-    """LangChain middleware that applies OWASP Agent Memory Guard protections.
+    """LangChain middleware that applies Agent Memory Guard protections.
 
     Scans model inputs and outputs for:
     - Prompt injection attempts embedded in memory/context
@@ -269,7 +269,7 @@ class MemoryGuardMiddleware(AgentMiddleware):
             elif self._on_violation == "strip":
                 return ToolMessage(
                     content=(
-                        "[Content removed by OWASP Agent Memory Guard: "
+                        "[Content removed by Agent Memory Guard: "
                         "security violation detected]"
                     ),
                     tool_call_id=result.tool_call_id,
@@ -311,7 +311,7 @@ class MemoryGuardMiddleware(AgentMiddleware):
             elif self._on_violation == "strip":
                 return ToolMessage(
                     content=(
-                        "[Content removed by OWASP Agent Memory Guard: "
+                        "[Content removed by Agent Memory Guard: "
                         "security violation detected]"
                     ),
                     tool_call_id=result.tool_call_id,

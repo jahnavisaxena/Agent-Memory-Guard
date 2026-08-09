@@ -2,9 +2,9 @@
 
 [![PyPI](https://img.shields.io/pypi/v/langchain-agent-memory-guard)](https://pypi.org/project/langchain-agent-memory-guard/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/jahnavisaxena/Agent-Memory-Guard/blob/main/LICENSE)
-[![OWASP](https://img.shields.io/badge/OWASP-Incubator-blue)](https://github.com/jahnavisaxena/Agent-Memory-Guard)
+[![Agent Memory Guard](https://img.shields.io/badge/Agent%20Memory%20Guard-Security-blue)](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 
-**LangChain middleware integration for [OWASP Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard)** — runtime defense against AI agent memory poisoning attacks (OWASP ASI06).
+**LangChain middleware integration for [Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard)** — runtime defense against AI agent memory poisoning attacks (OWASP ASI06).
 
 ## Overview
 
@@ -112,7 +112,7 @@ print(f"Total violations detected: {middleware.violation_count}")
 
 ## Related
 
-- [OWASP Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard) — Core library
+- [Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard) — Core library
 - [OWASP Agentic Security Initiative (ASI06)](https://owasp.org/www-project-agentic-security-initiative/) — The threat model
 - [agent-memory-guard on PyPI](https://pypi.org/project/agent-memory-guard/) — Core package
 

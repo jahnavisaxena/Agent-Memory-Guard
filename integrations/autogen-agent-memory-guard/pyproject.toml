@@ -5,14 +5,14 @@ build-backend = "hatchling.build"
 [project]
 name = "autogen-agent-memory-guard"
 version = "0.1.0"
-description = "AutoGen integration for OWASP Agent Memory Guard – runtime defense against AI agent memory poisoning attacks (OWASP ASI06)"
+description = "AutoGen integration for Agent Memory Guard – runtime defense against AI agent memory poisoning attacks (OWASP ASI06)"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.9"
 authors = [
-    {name = "OWASP Agent Memory Guard Contributors"},
+    {name = "Agent Memory Guard Contributors"},
 ]
-keywords = ["autogen", "owasp", "ai-security", "agent-memory", "memory-poisoning", "prompt-injection"]
+keywords = ["autogen", "ai-security", "agent-security", "agent-memory", "memory-poisoning", "prompt-injection"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",

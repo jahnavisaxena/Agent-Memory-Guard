@@ -1,16 +1,16 @@
 # Contributing Guidelines
 
-Thank you for your interest in contributing to an OWASP project. We welcome all contributions and appreciate your efforts to improve our projects.
+Thank you for your interest in contributing to this project! We welcome all contributions and appreciate your efforts to improve Agent Memory Guard.
 
 ## Getting Started
 
-To get started with contributing to any OWASP project, please follow these steps:
+To get started with contributing, please follow these steps:
 
-1. [Join](http://owasp.org/slack/invite) the [OWASP Slack workspace](https://owasp.slack.com) to connect with the OWASP community and get help with any questions you may have.
+1. Open a [GitHub Discussion](https://github.com/jahnavisaxena/Agent-Memory-Guard/discussions) to connect with the community and get help.
 
-2. Review the [OWASP Projects](https://owasp.org/projects/) page to browse the list of OWASP projects and find a project that aligns with your interests and skills.
+2. Review the [Agent Memory Guard repository](https://github.com/jahnavisaxena/Agent-Memory-Guard) to understand the project goals.
 
-3. Visit the project's individual page and repository to familiarize yourself with the project goals and objectives.
+3. Visit the project's repository to familiarize yourself with the project goals and objectives.
 
 4. Fork the repository and clone it to your local machine.
 
@@ -36,6 +36,6 @@ Before submitting a pull request, please make sure:
 
 ## Code of Conduct
 
-We ask that all contributors to OWASP projects abide by our [Code of Conduct](https://owasp.org/www-policy/operational/code-of-conduct). This code outlines our expectations for behavior within the project community and helps us maintain a welcoming and inclusive environment for all contributors.
+We ask that all contributors to this project abide by our [Code of Conduct](CODE_OF_CONDUCT.md). This code outlines our expectations for behavior within the project community and helps us maintain a welcoming and inclusive environment for all contributors.
 
-Thank you for your interest in contributing to an OWASP project. We appreciate your efforts to help us improve and grow our projects.
+Thank you for your interest in contributing to this project. We appreciate your efforts to help us improve and grow.

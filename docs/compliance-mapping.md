@@ -1,6 +1,6 @@
-# OWASP Agent Memory Guard: Regulatory Compliance Mapping
+﻿# Agent Memory Guard: Regulatory Compliance Mapping
 
-**Author:** Vaishnavi Gudur, OWASP Agent Memory Guard Project Lead  
+**Author:** Vaishnavi Gudur, Agent Memory Guard Project Lead  
 **Version:** 1.0  
 **Date:** June 2026  
 **Applicable Standards:** NIST AI RMF 1.0 (AI 100-1), EU AI Act (Regulation 2024/1689)
@@ -9,7 +9,7 @@
 
 ## Executive Summary
 
-This document maps the controls and capabilities provided by OWASP Agent Memory Guard (AMG) to the requirements of two major AI governance frameworks: the NIST Artificial Intelligence Risk Management Framework (AI RMF 1.0) and the European Union Artificial Intelligence Act (EU AI Act). The mapping demonstrates how AMG's runtime memory poisoning detection directly supports organizational compliance with these frameworks, particularly in the areas of security, robustness, and risk management for AI systems that employ persistent memory.
+This document maps the controls and capabilities provided by Agent Memory Guard (AMG) to the requirements of two major AI governance frameworks: the NIST Artificial Intelligence Risk Management Framework (AI RMF 1.0) and the European Union Artificial Intelligence Act (EU AI Act). The mapping demonstrates how AMG's runtime memory poisoning detection directly supports organizational compliance with these frameworks, particularly in the areas of security, robustness, and risk management for AI systems that employ persistent memory.
 
 Organizations deploying AI agents with persistent memory stores face a novel class of integrity risk — memory poisoning — that is explicitly recognized in the OWASP Top 10 for Agentic Applications (ASI06) [1] and MITRE ATLAS (AML.T0080.000) [2]. AMG provides the technical controls necessary to address these risks within the structured governance approaches mandated by both NIST and EU regulatory frameworks.
 
