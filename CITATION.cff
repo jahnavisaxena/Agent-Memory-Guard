@@ -16,7 +16,7 @@ authors:
     affiliation: "UPES, Dehradun"
 repository-code: "https://github.com/jahnavisaxena/Agent-Memory-Guard"
 url: "https://github.com/jahnavisaxena/Agent-Memory-Guard"
-license: Apache-2.0
+
 version: "0.2.2"
 keywords:
   - LLM agents

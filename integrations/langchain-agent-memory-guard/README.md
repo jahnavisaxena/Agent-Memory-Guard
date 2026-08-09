@@ -1,7 +1,7 @@
 ﻿# langchain-agent-memory-guard
 
 [![PyPI](https://img.shields.io/pypi/v/langchain-agent-memory-guard)](https://pypi.org/project/langchain-agent-memory-guard/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/jahnavisaxena/Agent-Memory-Guard/blob/main/LICENSE)
+
 [![Agent Memory Guard](https://img.shields.io/badge/Agent%20Memory%20Guard-Security-blue)](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 
 **LangChain middleware integration for [Agent Memory Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard)** — runtime defense against AI agent memory poisoning attacks (OWASP ASI06).

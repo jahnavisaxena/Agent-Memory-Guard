@@ -36,4 +36,4 @@ Community contributions are welcome for any item below.
 ## How to Contribute
 
 Pick any item above and open an issue to discuss your approach. See
-[CONTRIBUTING.md](CONTRIBUTING.md) for development setup instructions.
+the repository for development setup.

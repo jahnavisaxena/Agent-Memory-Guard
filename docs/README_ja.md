@@ -4,7 +4,7 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/agent-memory-guard.svg)](https://pypi.org/project/agent-memory-guard/)
 [![Python versions](https://img.shields.io/pypi/pyversions/agent-memory-guard.svg)](https://pypi.org/project/agent-memory-guard/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/jahnavisaxena/Agent-Memory-Guard/blob/main/LICENSE.md)
+
 [![Agent Memory Guard](https://img.shields.io/badge/Agent%20Memory%20Guard-Security-blue)](https://github.com/jahnavisaxena/Agent-Memory-Guard)
 
 > 🇯🇵 これは日本語版READMEです。[English version はこちら](../README.md)
@@ -179,7 +179,7 @@ Agent Memory Guardは以下の規制・フレームワークに対応：
 
 ## 貢献
 
-コントリビューションを歓迎します。詳細は[CONTRIBUTING.md](../CONTRIBUTING.md)をご覧ください。
+コントリビューションを歓迎します。詳細はをご覧ください。
 
 ---
 

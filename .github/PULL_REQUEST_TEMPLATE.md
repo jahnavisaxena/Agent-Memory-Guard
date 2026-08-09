@@ -22,6 +22,6 @@
 
 ## Checklist
 
-- [ ] Follows the conventions in [CONTRIBUTING.md](../CONTRIBUTING.md)
+- [ ] Follows the conventions in 
 - [ ] No secrets, credentials, or PII committed
 - [ ] No unverifiable claims added to README or docs

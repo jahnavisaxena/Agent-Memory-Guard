@@ -1,4 +1,4 @@
-site_name: Agent Memory Guard
+﻿site_name: Agent Memory Guard
 site_description: Runtime defense layer that protects AI agent memory from poisoning, injection, and manipulation attacks.
 site_url: https://jahnavisaxena.github.io/Agent-Memory-Guard/
 repo_url: https://github.com/jahnavisaxena/Agent-Memory-Guard
@@ -101,4 +101,4 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/jahnavisaxena/Agent-Memory-Guard
     - icon: fontawesome/brands/python
-      link: https://pypi.org/project/agent-memory-guard/
+      link: https://github.com/jahnavisaxena/Agent-Memory-Guard

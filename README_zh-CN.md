@@ -116,4 +116,4 @@ def safe_add(mem0_client, *, user_id: str, content: str, key: str) -> bool:
 
 ## 许可证
 
-Apache-2.0
+© 2026 Jahnavi Saxena. All Rights Reserved.

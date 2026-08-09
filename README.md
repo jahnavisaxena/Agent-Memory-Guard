@@ -13,9 +13,7 @@
 ### 🔐 Runtime Defense for AI Agent Memory Poisoning (ASI06)
 
 [![CI](https://github.com/jahnavisaxena/Agent-Memory-Guard/actions/workflows/ci.yml/badge.svg)](https://github.com/jahnavisaxena/Agent-Memory-Guard/actions/workflows/ci.yml)
-[![PyPI version](https://img.shields.io/pypi/v/agent-memory-guard.svg)](https://pypi.org/project/agent-memory-guard/)
-[![Python versions](https://img.shields.io/pypi/pyversions/agent-memory-guard.svg)](https://pypi.org/project/agent-memory-guard/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/jahnavisaxena/Agent-Memory-Guard/blob/main/LICENSE.md)
+[![Python versions](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
 
 </div>
 
@@ -25,17 +23,6 @@
 </p>
 
 ---
-
-> **⭐ If you find this project useful for securing your AI agents, please consider giving it a star on GitHub!**
-
-<p align="center">
-  <a href="https://colab.research.google.com/github/jahnavisaxena/Agent-Memory-Guard/blob/main/examples/notebooks/poison_and_protect.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" /></a>
-  <a href="https://codespaces.new/jahnavisaxena/Agent-Memory-Guard?quickstart=1"><img src="https://github.com/codespaces/badge.svg" alt="Open in GitHub Codespaces" height="20" /></a>
-</p>
-
-```bash
-pip install agent-memory-guard
-```
 
 ```python
 from agent_memory_guard import MemoryGuard, Policy, PolicyViolation
@@ -107,10 +94,6 @@ history = GuardedChatMessageHistory(
 ### LangChain middleware
 
 Full agent protection — model inputs, outputs, **and tool outputs** (the primary injection vector):
-
-```bash
-pip install langchain-agent-memory-guard
-```
 
 ```python
 from langchain.agents import create_agent
@@ -274,26 +257,15 @@ AMG controls map to **NIST AI RMF 1.0** and **EU AI Act** requirements. See the 
 
 ## About
 
-This project is developed and maintained by **Jahnavi Saxena** (UPES, Dehradun) as part of research into AI agent security and memory integrity defenses.
+Developed and maintained by **Jahnavi Saxena** (UPES, Dehradun) as part of research into AI agent security and memory integrity defenses.
 
 - **GitHub:** [jahnavisaxena](https://github.com/jahnavisaxena)
 - **Email:** jahnavisaxena96@gmail.com
-- **Repository:** [Agent-Memory-Guard](https://github.com/jahnavisaxena/Agent-Memory-Guard)
-
-## Contributing
-
-Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-High-leverage contributions:
-- **Framework adapters** — LlamaIndex, CrewAI, Haystack, custom RAG stacks
-- **Backends** — Redis, PostgreSQL, vector-store integrations (Pinecone, Weaviate, Qdrant)
-- **Detectors** — new threat categories or higher-recall versions of existing ones
-- **Docs & examples** — your real-world usage helps others adopt the project
 
 ## Security
 
-If you discover a security vulnerability, please open a [GitHub issue](https://github.com/jahnavisaxena/Agent-Memory-Guard/issues) for responsible disclosure.
+To report a security vulnerability, contact: jahnavisaxena96@gmail.com
 
-## License
+## Copyright
 
-Apache-2.0
+© 2026 Jahnavi Saxena. All Rights Reserved.

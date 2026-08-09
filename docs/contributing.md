@@ -121,4 +121,4 @@ For security vulnerabilities, please use [GitHub Security Advisories](https://gi
 
 ## License
 
-Apache 2.0 — see [LICENSE](https://github.com/jahnavisaxena/Agent-Memory-Guard/blob/main/LICENSE) for details.
+© 2026 Jahnavi Saxena. All Rights Reserved.
